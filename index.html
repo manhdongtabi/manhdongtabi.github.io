@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>manhdongtabi — BIM · FEM · AI Engineering Automation</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --border: #1f2937;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #0f172a, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 56px 24px; }
+    header { margin-bottom: 48px; border-bottom: 1px solid var(--border); padding-bottom: 32px; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; max-width: 720px; }
+    h2 { font-size: 1.25rem; margin: 36px 0 16px; color: #f9fafb; display: flex; align-items: center; gap: 8px; }
+    h2::before { content: ""; width: 4px; height: 20px; background: var(--accent); border-radius: 2px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      transition: border-color .2s, transform .2s;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card h3 { font-size: 1rem; margin-bottom: 8px; color: var(--accent); }
+    .card p { font-size: .92rem; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .tag {
+      font-size: 12px;
+      padding: 2px 10px;
+      border-radius: 6px;
+      background: rgba(52, 211, 153, 0.1);
+      color: var(--accent-2);
+      border: 1px solid rgba(52, 211, 153, 0.2);
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">BIM · FEM · AI Engineering Automation</span>
+      <h1>manhdongtabi</h1>
+      <p class="subtitle">
+        Hệ sinh thái tự động hóa kỹ thuật xây dựng kết nối AI trực tiếp tới 7 phần mềm chuyên ngành:
+        Cầu đường, Hầm ngầm TBM/Metro, Nhà cao tầng, Địa kỹ thuật FEM và Cơ điện tử.
+      </p>
+    </header>
+
+    <section>
+      <h2>Hệ Sinh Thái 7 Phần Mềm Kết Nối MCP</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>AutoCAD &amp; Civil 3D</h3>
+          <p>Tự động hóa bản vẽ 2D/3D bằng AutoLISP <code>entmake</code>, chuẩn hóa Layer/DimStyle TCVN &amp; xuất BOQ Excel tự động.</p>
+          <div class="tags"><span class="tag">AutoLISP</span><span class="tag">C# .NET</span><span class="tag">BOQ</span></div>
+        </div>
+        <div class="card">
+          <h3>Autodesk Revit 2025</h3>
+          <p>Add-in AI dựng mô hình 3D High-LOD, Map-to-BIM, phối hợp đa tác nhân MEP và kiểm tra trực quan tự động.</p>
+          <div class="tags"><span class="tag">Revit API</span><span class="tag">Parametric BIM</span><span class="tag">MEP</span></div>
+        </div>
+        <div class="card">
+          <h3>PLAXIS 2D &amp; 3D</h3>
+          <p>Đồng mô phỏng đào hầm TBM từng bước, tường vây hố đào sâu, móng cọc trụ cầu và xuất biểu đồ địa kỹ thuật tự động.</p>
+          <div class="tags"><span class="tag">FEM</span><span class="tag">TBM</span><span class="tag">Python API</span></div>
+        </div>
+        <div class="card">
+          <h3>MIDAS Civil &amp; InfraWorks</h3>
+          <p>Liên thông bình đồ cầu đường 3D sang mô hình kết cấu nhịp dầm Super-T, cầu dây văng và giải tích hoạt tải HL-93.</p>
+          <div class="tags"><span class="tag">MCT</span><span class="tag">Bridge 3D</span><span class="tag">HL-93</span></div>
+        </div>
+        <div class="card">
+          <h3>Navisworks Manage</h3>
+          <p>Hợp nhất đa mô hình BIM (.rvt + .dwg → .nwd), tự động phát hiện va chạm 3D giữa kết cấu – hầm – MEP.</p>
+          <div class="tags"><span class="tag">Clash Detection</span><span class="tag">Federation</span></div>
+        </div>
+        <div class="card">
+          <h3>Mô Phỏng Điều Khiển &amp; Báo Cáo</h3>
+          <p>Giải hệ phương trình cơ học, mô phỏng PID (SciPy/Control) và xuất thuyết minh kỹ thuật Word/PDF/Excel tự động.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">PID Control</span><span class="tag">Automation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 manhdongtabi · Built with GitHub Pages</span>
+      <span><a href="https://github.com/manhdongtabi" target="_blank" rel="noopener">GitHub Profile &rarr;</a></span>
+    </footer>
+  </div>
+</body>
+</html>
